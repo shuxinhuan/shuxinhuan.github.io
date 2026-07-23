@@ -112,11 +112,9 @@ function Resume () {
     <h4>Peer-reviewed Journal Publications</h4>
     <div>
         {journal.map((paper: PAPER, index: number) => {
-          let first = journal[0].year
-          let year = index === 0 ? `${first}` : ''
-          if (index !== 0 && first !== paper.year) {
+          let year = index === 0 ? `${journal[0].year}` : ''
+          if (index !== 0 && journal[index-1].year !== paper.year) {
             year = `${paper.year}`
-            first = paper.year
           }
           return (
             <div className="entry">
@@ -138,11 +136,9 @@ function Resume () {
     <h4>Peer-reviewed Conference Publications</h4>
     <div>
       {conf.map((paper: PAPER, index: number) => {
-        let first = conf[0].year
-        let year = index === 0 ? `${first}` : ''
-        if (index !== 0 && first !== paper.year) {
+        let year = index === 0 ? `${conf[0].year}` : ''
+        if (index !== 0 && conf[index - 1].year !== paper.year) {
           year = `${paper.year}`
-          first = paper.year
         }
         return (
           <div className="entry">
@@ -164,11 +160,9 @@ function Resume () {
     <h4>Pre-prints, Workshop Papers, Posters, and Art Works</h4>
     <div>
       {others.map((paper: PAPER, index: number) => {
-        let first = others[0].year
-        let year = index === 0 ? `${first}` : ''
-        if (index !== 0 && first !== paper.year) {
+        let year = index === 0 ? `${others[0].year}` : ''
+        if (index !== 0 && others[index - 1].year !== paper.year) {
           year = `${paper.year}`
-          first = paper.year
         }
         return (
           <div className="entry">
