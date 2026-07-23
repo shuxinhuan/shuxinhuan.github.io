@@ -8,7 +8,7 @@ export const paperList: PAPER[] = [
     "title": "DataSway: Vivifying Metaphoric Visualization with Animation Clip Generation and Coordination",
     "authorsA": "Liwenhan Xie, Jiayi Zhou, Anyi Rao, Huamin Qu, ",
     "authorsB": "",
-    "type": "Other",
+    "type": "Conference",
     "year": 2026,
     "abbr": "DIS'26",
     "full": "ACM Designing Interactive Systems, 2026",
@@ -20,6 +20,24 @@ export const paperList: PAPER[] = [
       "Demo": "https://shellywhen.github.io/datasway/",
       "Corpus": "https://datasway.notion.site/",
       "DOI": "https://doi.org/10.1145/3800645.3813048",
+    } as MATERIALS
+  },
+  {
+    "category": ["transform", 'vis+ai'],
+    "tags": ['Data Transformation', 'Human-AI Interaction', 'Trustworthy AI'],
+    "thumb": "./pub/rulescope.png",
+    "title": "RuleScope: Semantic-aware Authoring of Data Validation Rules",
+    "authorsA": "Zhongsu Luo, Di Weng, Jiawen Zhu, Shuhan Liu, Xiwen Cai, Ran Chen, Kai Xiong, Jiajun Zhu, ",
+    "authorsB": ", Yingcai Wu",
+    "type": "Journal",
+    "year": 2026,
+    "abbr": "TVCG'26",
+    "full": "IEEE Transactions on Visualization and Computer Graphics, 2026",
+    "honor": "",
+    "materials": {
+      "Paper": "./pub/rulescope.pdf",
+      "DOI": "https://doi.org/10.1109/TVCG.2026.3697222",
+      "Github": "https://github.com/rulescopevis/RuleScope"
     } as MATERIALS
   },
   {
