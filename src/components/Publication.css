@@ -135,21 +135,18 @@
 .material::after {
   content: '|';
   color: #444;
-  font-weight: 300;
   margin: 0px 8px;
 }
 
 .material:first-of-type::before {
   content: '[';
   color: #444;
-  font-weight: 300;
   margin-right: 4px;
 }
 
 .material:last-of-type::after {
   content: ']';
   color: #444;
-  font-weight: 300;
   margin: 0px 15px 0px 4px;
 }
 

@@ -47,18 +47,19 @@ function News () {
       <Divider />
       <div className="sec-title"><span className="bg-hl">News</span></div>
       <div className="content">
-        <div className="news">
+        {/* <div className="news">
           <span className="time">Pinned 📌</span>
           <span className="item">I am actively seeking <b>motivated students</b> to join the group! See <a className="text-hl" href='https://shuxinhuan.github.io/#prospectives'>working with me</a> for more information.
-          {/* See <a className="text-hl" href="./img/projects.pdf" target='_blank'>my project introduction</a> for more information. */}
-          
-          {/* <Link to={`./#prospectives`}>xxx</Link> */}
           </span>
-        </div>
+        </div> */}
         {/* <div className="news">
           <span className="time">Pinned 📌</span>
           <span className="item">We are organizing a monthly 📊 <a className="text-hl" href="https://www.meetup.com/datavisedinburgh/" target='_blank'>Data Visualisation Meetup</a> in Newcastle and Edinburgh. Welcome to subscribe and stay updated on our events! </span>
         </div> */}
+        <div className="news">
+          <span className="time">2026.11</span>
+          <span className="item">I'm very glad to join 📍<a className="text-hl" href="https://www.cst.zju.edu.cn/">Zhejiang University</a> as a <b> tenure-track assistant professor </b> (ZJU 100 Young Professor)! </span>
+        </div>
         <div className="news">
           <span className="time">2026.05</span>
           <span className="item">Our paper <em><a href="https://shellywhen.github.io/projects/DataSway" className="text-hl" target='_blank'>DataSway: Vivifying Metaphoric Visualization with Animation Clip Generation and Coordination</a></em> got the 🏆 <b style={{ color: '#CC4326' }}>Best Paper</b> award in <strong>ACM DIS 2026</strong>. Congratulations to Shelly and all the co-authors!</span>

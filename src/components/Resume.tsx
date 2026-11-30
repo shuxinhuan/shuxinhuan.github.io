@@ -32,14 +32,14 @@ function Resume () {
       <h1>Xinhuan Shu</h1>
       <div className='contact'>
         <div className='address'>
-          <span>School of Computing</span>
-          <span>Newcastle University</span>
-          <span>Urban Science Building</span>
-          <span>Newcastle upon Tyne, NE4 5TG</span>
+          {/* <span>412, Building 5</span> */}
+          <span>Zhejiang University (Ningbo Campus)</span>
+          <span>5 Xuefu Rd., Ningbo</span>
+          <span>Zhejiang Province, China</span>
         </div>
         <div className='misc'>
-          <span>+44 753336328 <i className="fa-solid fa-phone"></i></span>
-          <span><a href="mailto:xinhuan.shu@newcastle.ac.uk">xinhuan.shu@newcastle.ac.uk <i className="fa-solid fa-envelope"></i></a></span>
+          {/* <span>+86 <i className="fa-solid fa-phone"></i></span> */}
+          <span><a href="mailto:xinhuan.shu@newcastle.ac.uk">xinhuan.shu@gmail.com<i className="fa-solid fa-envelope"></i></a></span>
           <span><a href='https://shuxinhuan.github.io/'>https://shuxinhuan.github.io/ <i className="fa-solid fa-globe"></i></a></span>
           <span><a href="https://twitter.com/shuxinhuan">@shuxinhuan <i className="fa-brands fa-twitter"></i></a></span>
         </div>
@@ -48,7 +48,14 @@ function Resume () {
       <h3>PROFESSIONAL EXPERIENCE</h3>
       <div>
         <div className="entry">
-          <span className="time">2024-</span>
+          <span className="time">2026-</span>
+          <span className="item">
+            <span className='cv-hl'>Zhejiang University</span>, China <br /> 
+            <em>Assistant Professor, School of Software Technology</em> <br />
+          </span>
+        </div>
+        <div className="entry">
+          <span className="time">2024-26</span>
           <span className="item">
             <span className='cv-hl'>Newcastle University</span>, Newcastle Upon Tyne, UK <br /> 
             <em>Lecturer (Assistant Professor), School of Computing</em> <br /> 
@@ -108,7 +115,7 @@ function Resume () {
       </div>
 
     <h3>PUBLICATIONS</h3>
-    <span>* denotes equal contribution</span>
+    <span>* denotes equal contribution, </span>
     <h4>Peer-reviewed Journal Publications</h4>
     <div>
         {journal.map((paper: PAPER, index: number) => {
