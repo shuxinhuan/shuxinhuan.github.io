@@ -32,11 +32,11 @@ function About () {
       <div className="content">
         <p>
           I'm a <b style={{ fontWeight: 500 }}>tenure-track assistant professor</b> (ZJU 100 Young Professor) at <a className="hl-about" href="http://www.cst.zju.edu.cn">School of Software Technology, Zhejiang University</a>. 
-          I'm also a faculty member of <a className="hl-about" href="https://zjuidg.org/">Interactive Data Group</a> led by <a className="hl-about" href="https://www.ycwu.org/">Prof. Yingcai Wu</a> at <a className="hl-about" href="https://www.cad.zju.edu.cn/">State Key Lab of CAD&CG, Zhejiang University</a>. 
-          My research focuses on <span className="hl">designing human–AI collaborative systems</span> to democratize how people engage with data through visualization.
-          {/* My work facilitates a broad spectrum of data activities, such as data wrangling, analysis, decision-making, and storytelling, with a strong emphasis on promoting data and AI literacy for all.   */}
-          My vision is to <span className="hl">enable everyone to confidently and critically explore, communicate, and act on data and AI</span>.
+          I'm also a faculty member of <a className="hl-about" href="https://zjuidg.org/">Interactive Data Group</a>, led by <a className="hl-about" href="https://www.ycwu.org/">Prof. Yingcai Wu</a> at <a className="hl-about" href="https://www.cad.zju.edu.cn/">State Key Lab of CAD&CG, Zhejiang University</a>. 
+          My work studies how to <span className="hl">empower people to engage confidently and critically with data through intelligent visualization tools</span>. More recently, I focus on <span className="hl">designing collaborative AI agents that embrace imprecise, evolving human intent</span>.
+          {/* My research focuses on <span className="hl">designing human–AI collaborative systems</span> to democratize how people engage with data through visualization. My vision is to <span className="hl">enable everyone to confidently and critically explore, communicate, and act on data and AI</span>. */}
          </p>
+        {/* My work facilitates a broad spectrum of data activities, such as data wrangling, analysis, decision-making, and storytelling, with a strong emphasis on promoting data and AI literacy for all.   */}
 
         {/* My research aims to <span className="hl">engage humans in interacting with the world of data through visualization</span>. */}
         
