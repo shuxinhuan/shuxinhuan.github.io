@@ -39,7 +39,7 @@ function Resume () {
         </div>
         <div className='misc'>
           {/* <span>+86 <i className="fa-solid fa-phone"></i></span> */}
-          <span><a href="mailto:xinhuan.shu@newcastle.ac.uk">xinhuan.shu@gmail.com<i className="fa-solid fa-envelope"></i></a></span>
+          <span><a href="mailto:xinhuan.shu@zju.edu.cn">xinhuan.shu@zju.edu.cn<i className="fa-solid fa-envelope"></i></a></span>
           <span><a href='https://shuxinhuan.github.io/'>https://shuxinhuan.github.io/ <i className="fa-solid fa-globe"></i></a></span>
           <span><a href="https://twitter.com/shuxinhuan">@shuxinhuan <i className="fa-brands fa-twitter"></i></a></span>
         </div>
@@ -265,7 +265,7 @@ function Resume () {
         <div className="entry">
           <span className="time">2024-25</span>
           <span className="item">
-            <span className='cv-hl'>CSC3833: Data Visualization and Visual Analytics</span> (Newcastle Univeristy)
+            <span className='cv-hl'>CSC3833: Data Visualization and Visual Analytics</span> (Newcastle University)
             <br />
             A visualization course in the undergraduate level.
           </span>
@@ -273,7 +273,7 @@ function Resume () {
         <div className="entry">
           <span className="time">2025</span>
           <span className="item">
-            <span className='cv-hl'>CSC8646: Generative AI in Business</span> (Newcastle Univeristy)
+            <span className='cv-hl'>CSC8646: Generative AI in Business</span> (Newcastle University)
             <br />
             A course in the postgraduate level on the applications of generative AI in business contexts.
           </span>
@@ -281,7 +281,7 @@ function Resume () {
         <div className="entry">
           <span className="time">2024</span>
           <span className="item">
-            <span className='cv-hl'>CSC8632: Data Science in the wild</span> (Newcastle Univeristy)
+            <span className='cv-hl'>CSC8632: Data Science in the wild</span> (Newcastle University)
             <br />
             A practical course in the postgraduate level that immerses students in real-world data science challenges.
           </span>
@@ -293,7 +293,7 @@ function Resume () {
         <div className="entry">
           <span className="time">2024-25</span>
           <span className="item">
-            <span className='cv-hl'>Data Visualization in Human-centered Data Science</span> (Newcastle Univeristy)
+            <span className='cv-hl'>Data Visualization in Human-centered Data Science</span> (Newcastle University)
             <br />
             In <em>Human-AI Interaction</em>, and <em>Complex Data Visualization</em> (Postgraduate Level Course)
           </span>

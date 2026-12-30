@@ -21,7 +21,7 @@ function About () {
           </div>
 
           <div className="links">
-            <a href="mailto:xinhuan.shu@gmail.com"><i className="fa-solid fa-envelope fa-xl"></i></a>
+            <a href="mailto:xinhuan.shu@zju.edu.cn"><i className="fa-solid fa-envelope fa-xl"></i></a>
             <a href="https://scholar.google.com/citations?hl=en&user=S4bByOIAAAAJ"><i className="fa-brands fa-google fa-xl"></i></a>
             <a href="https://twitter.com/shuxinhuan"><i className="fa-brands fa-twitter fa-xl"></i></a>
           </div>
@@ -33,7 +33,7 @@ function About () {
         <p>
           I'm a <b style={{ fontWeight: 500 }}>tenure-track assistant professor</b> (ZJU 100 Young Professor) at <a className="hl-about" href="http://www.cst.zju.edu.cn">School of Software Technology, Zhejiang University</a>. 
           I'm also a faculty member of <a className="hl-about" href="https://zjuidg.org/">Interactive Data Group</a>, led by <a className="hl-about" href="https://www.ycwu.org/">Prof. Yingcai Wu</a> at <a className="hl-about" href="https://www.cad.zju.edu.cn/">State Key Lab of CAD&CG, Zhejiang University</a>. 
-          My work studies how to <span className="hl">empower people to engage confidently and critically with data through intelligent visualization tools</span>. More recently, I focus on <span className="hl">designing collaborative AI agents that embrace imprecise, evolving human intent</span>.
+          My work studies how to <span className="hl">empower people to confidently and critically interact with data through intelligent visualization tools</span>. More recently, I focus on <span className="hl">designing collaborative AI agents that embrace imprecise, evolving human intent</span>.
           {/* My research focuses on <span className="hl">designing human–AI collaborative systems</span> to democratize how people engage with data through visualization. My vision is to <span className="hl">enable everyone to confidently and critically explore, communicate, and act on data and AI</span>. */}
          </p>
         {/* My work facilitates a broad spectrum of data activities, such as data wrangling, analysis, decision-making, and storytelling, with a strong emphasis on promoting data and AI literacy for all.   */}
@@ -42,7 +42,7 @@ function About () {
         
 
         <p>
-          Before joining Zhejiang University, I spent some great years in the UK at at <a className="hl-about" href="https://www.ncl.ac.uk/">Newcastle University</a>, as a Lecturer (Assistant Professor) and Program Director of the MSc in Human-Centred AI, and at the <a className="hl-about" href="https://www.ed.ac.uk/">University of Edinburgh</a>, as a postdoc with <a className="hl-about" href="https://benjbach.github.io/" target="_blank">Dr. Benjamin Bach</a> in <a className="hl-about" href="https://vishub.net/">VisHub</a>. I obtained my Ph.D. from the <a className="hl-about" href="https://www.ust.hk/">Hong Kong University of Science and Technology (HKUST)</a>, supervised by <a className="hl-about" href="http://huamin.org/" target="_blank">Prof. Huamin Qu</a> in <a className="hl-about" href="http://vis.cse.ust.hk/" target="_blank">VisLab</a>. 
+          Before joining Zhejiang University, I spent some great years in the UK at <a className="hl-about" href="https://www.ncl.ac.uk/">Newcastle University</a>, as a Lecturer (Assistant Professor) and Program Director of the MSc in Human-Centred AI, and at the <a className="hl-about" href="https://www.ed.ac.uk/">University of Edinburgh</a>, as a postdoc with <a className="hl-about" href="https://benjbach.github.io/" target="_blank">Dr. Benjamin Bach</a> in <a className="hl-about" href="https://vishub.net/">VisHub</a>. I obtained my Ph.D. from the <a className="hl-about" href="https://www.ust.hk/">Hong Kong University of Science and Technology (HKUST)</a>, supervised by <a className="hl-about" href="http://huamin.org/" target="_blank">Prof. Huamin Qu</a> in <a className="hl-about" href="http://vis.cse.ust.hk/" target="_blank">VisLab</a>. 
         </p>
 
         {/* <p>

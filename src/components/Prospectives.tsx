@@ -17,7 +17,7 @@ function Prospectives() {
       <h3>For PhD and Master's Applications:</h3>
       <p>I am currently offering <b className='text-hl'>multiple funded PhD</b> and <b className='text-hl'> master's positions</b>.</p>
 
-      <p>Browse <a className="text-hl" href="https://shuxinhuan.github.io/">my research</a> and <a className="text-hl" href="https://shuxinhuan.github.io/#publication">past publication</a> for ideas. I'm also glad to talk with students who bring their own ideas that fit my research. If you are interested, please reach out via <a className='text-hl' href="mailto:xinhuan.shu@gmail.com">email</a> with the title to be <code className='hl'>Prospective [PhD/Master's]-[Your Name]</code>. I encourage you to briefly describe your motivation for applying, and also attach your resume, and related research experience. </p> 
+      <p>Browse <a className="text-hl" href="https://shuxinhuan.github.io/">my research</a> and <a className="text-hl" href="https://shuxinhuan.github.io/#publication">past publication</a> for ideas. I'm also glad to talk with students who bring their own ideas that fit my research. If you are interested, please reach out via <a className='text-hl' href="mailto:xinhuan.shu@zju.edu.cn">email</a> with the title to be <code className='hl'>Prospective [PhD/Master's]-[Your Name]</code>. I encourage you to briefly describe your motivation for applying, and also attach your resume, and related research experience. </p> 
 
       <h3>For Visiting Scholars and Interns:</h3>
       <p>I welcome visiting scholars, visiting PhD students, and interns who want to work with me on research. Ideally, each project leads to a high-quality paper. Please email me with your CV and a short description of the project you have in mind.</p>
